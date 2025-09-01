@@ -1,4 +1,4 @@
-/node_modules
+node_modules/
 /.pnp
 .pnp.js
 
@@ -38,11 +38,10 @@ next-env.d.ts
 # ide
 .vscode
 
-node_modules/
 
 
 # Ignore envConfig folder
-envConfig/
+/envConfig
 
 # Ignore specific config files
 src/config/env.ts
