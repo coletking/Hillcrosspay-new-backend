@@ -1,0 +1,6 @@
+# Ignore envConfig folder
+envConfig/
+
+# Ignore specific config files
+src/config/env.ts
+src/config/database
