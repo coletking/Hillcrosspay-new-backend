@@ -155,10 +155,6 @@ export const sendPhoneVerificationToUser = async (
 };
 
 
-
-/**
- * Verify Email
- */
 export async function verifyEmail(
   token: string
 ): Promise<{ success: boolean; error?: string }> {

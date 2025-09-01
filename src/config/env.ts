@@ -9,11 +9,11 @@ export const config = {
  USER: 'postgres',
  PASSWORD: 'reset1234',
  SSL: false,
-  MAX_CONNECTIONS:1000,
-   SMS_TOKEN_ID: 'BD7BF8462E784D158A8385DE4CD83FD0-01-B',
+ MAX_CONNECTIONS: 1000,
+ SMS_TOKEN_ID: 'BD7BF8462E784D158A8385DE4CD83FD0-01-B',
  SMS_TOKEN_SECRET: 'hJUpSq*gDgIhqfMQhHaRI8fwY32md',
  SMS_API_URL: 'https://api.bulksms.com/v1/messages',
-  FRONTEND_URL: 'http://localhost:3000',
- fromEmail: 'lovecareandyou@gmail.com',
+ FRONTEND_URL: 'http://localhost:3000',
+ fromEmail: 'lovecareandyou@gmail.com'  ,
  googlePass:""
 };

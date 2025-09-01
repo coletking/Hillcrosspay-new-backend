@@ -13,7 +13,6 @@ const UserToken = initUserTokenModel(sequelize);
 export const setupAssociations = () => {
   User.hasOne(Wallet, { foreignKey: "userId", as: "wallet" });
   Wallet.belongsTo(User, { foreignKey: "userId", as: "user" });
-
   User.hasMany(UserToken, { foreignKey: "userId", as: "tokens" });
   UserToken.belongsTo(User, { foreignKey: "userId", as: "user" });
 };
